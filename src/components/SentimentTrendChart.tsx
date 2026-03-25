@@ -146,6 +146,7 @@ export function SentimentTrendChart({ comments, onPointClick }: SentimentTrendCh
       labels: { style: { color: subTextColor } }
     },
     yAxis: {
+      
       title: { text: null },
       min: -1.1,
       max: 1.1,
